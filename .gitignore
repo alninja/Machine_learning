@@ -1,3 +1,6 @@
 *.csv
 *xlsx
 *.sav
+
+# Exception: Allow this specific CSV file
+!Ningwa_Data.csv
